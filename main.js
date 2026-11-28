@@ -236,9 +236,9 @@ class fullybrowserControll  extends utils.Adapter {
             if (idx !== -1) {
                 const conf = cmdsSwitches[idx];
                 const onOrOffCmd = obj.cmd === conf.mqttOn;
-                await this.setStateAsync(`${pthCmd}.${conf.id}`, {val: onOrOffCmd, ack: true});
-                await this.setStateAsync(`${pthCmd}.${conf.cmdOn}`, {val: onOrOffCmd, ack: true});
-                await this.setStateAsync(`${pthCmd}.${conf.cmdOff}`, {val: !onOrOffCmd, ack: true});
+                for (const s of _methods.getSwitchAckStates(conf, onOrOffCmd, cmds)) {
+                    await this.setStateAsync(`${pthCmd}.${s.id}`, {val: s.val, ack: true});
+                }
             } else {
                 const idx2 = this.getIndexFromConf(cmds, ['id'], obj.cmd);
                 if (idx2 !== -1 && cmds[idx2].type === 'boolean') {
@@ -303,10 +303,10 @@ class fullybrowserControll  extends utils.Adapter {
                     }
 
                     if (switchConf !== undefined) {
-                        const onOrOffCmdVal = cmd === switchConf.cmdOn;
-                        await this.setStateAsync(`${pth}.${switchConf.id}`, { val: onOrOffCmdVal, ack: true });
-                        await this.setStateAsync(`${pth}.${switchConf.cmdOn}`, {val: onOrOffCmdVal, ack: true});
-                        await this.setStateAsync(`${pth}.${switchConf.cmdOff}`, { val: !onOrOffCmdVal, ack: true });
+                        // cmd is the switch state id (e.g. 'screenSwitch'), so use the written value
+                        for (const s of _methods.getSwitchAckStates(switchConf, !!stateObj.val, cmds)) {
+                            await this.setStateAsync(`${pth}.${s.id}`, { val: s.val, ack: true });
+                        }
 
                     } else {
                         if (typeof stateObj.val === 'boolean') {
