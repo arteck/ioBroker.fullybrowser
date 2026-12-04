@@ -131,6 +131,7 @@
     },
     "platform": "Javascript/Node.js",
     "mode": "daemon",
+    "declareUsedResources": true,
     "enabled": false,
     "tier": 2,
     "readme": "https://github.com/arteck/ioBroker.fullybrowser/blob/master/README.md",
