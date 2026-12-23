@@ -69,10 +69,7 @@ class fullybrowserControll  extends utils.Adapter {
                     val: this.fullysEnbl[ip].apiType,
                     ack: true
                 });
-                this.setState(`${this.fullysEnbl[ip].id  }.alive`, {
-                    val: false,
-                    ack: true
-                });
+                this.setAliveStatus(this.fullysEnbl[ip].id, false);
             }
 
             // all disabled
@@ -86,10 +83,7 @@ class fullybrowserControll  extends utils.Adapter {
                         val: this.fullysDisbl[ip].apiType,
                         ack: true
                     });
-                    this.setState(`${this.fullysDisbl[ip].id  }.alive`, {
-                        val: null,
-                        ack: true
-                    });
+                    this.setAliveStatus(this.fullysDisbl[ip].id, null);
                 }
             }
 
@@ -122,7 +116,7 @@ class fullybrowserControll  extends utils.Adapter {
 
             // if alive status changed or first call
             if ((!calledBefore && isAlive === true) || prevIsAlive !== isAlive) {
-                this.setState(`${this.fullysEnbl[ip].id}.alive`, { val: isAlive, ack: true });
+                this.setAliveStatus(this.fullysEnbl[ip].id, isAlive);
 
                 if (this.config.messageMQTTAlive) {
                     if (isAlive) {
@@ -200,10 +194,18 @@ class fullybrowserControll  extends utils.Adapter {
 
     aliveUpdate(dev, val) {
         this.setState(`${dev  }.lastInfoUpdate`, { val: Date.now(), ack: true });
-        this.setState(`${dev  }.alive`, { val: val, ack: true });
+        this.setAliveStatus(dev, val);
         if (!val && this.config.zeroBattery) {
             this.setState(`${dev  }.Info.batteryLevel`, { val: 0, ack: true });
         }
+    }
+
+    setAliveStatus(dev, val) {
+        this.setState(`${dev}.alive`, { val: val, ack: true });
+        this.setState(`${dev}.unreachable`, {
+            val: val === null ? null : !val,
+            ack: true
+        });
     }
 
     async onMqttEvent(obj) {
@@ -371,10 +373,7 @@ class fullybrowserControll  extends utils.Adapter {
             if (this.fullysAll) {
                 for (const ip in this.fullysAll) {
                     if (await this.getObjectAsync(this.fullysAll[ip].id)) {
-                        this.setState(`${this.fullysAll[ip].id  }.alive`, {
-                            val: null,
-                            ack: true
-                        });
+                        this.setAliveStatus(this.fullysAll[ip].id, null);
                     }
                 }
             }
@@ -561,6 +560,18 @@ class fullybrowserControll  extends utils.Adapter {
                     desc: 'If Fully Browser is alive or not',
                     type: 'boolean',
                     role: 'indicator.reachable',
+                    read: true,
+                    write: false
+                },
+                native: {}
+            });
+            await this.setObjectNotExistsAsync(`${device.id  }.unreachable`, {
+                type: 'state',
+                common: {
+                    name: 'Is Fully unreachable?',
+                    desc: 'If Fully Browser is unreachable',
+                    type: 'boolean',
+                    role: 'indicator.maintenance.unreach',
                     read: true,
                     write: false
                 },
