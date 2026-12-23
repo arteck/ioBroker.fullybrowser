@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "fullybrowser",
-    "version": "3.1.5",
+    "version": "3.1.6",
     "news": {
+      "3.1.6": {
+        "en": "fix ack of switch commands: motionDetectionSwitch no longer writes to non-existing state Commands.motionDetection; switch states are confirmed with the actual value instead of always false\nAdapter requires node.js >= 22 now\nThe port of the MQTT server is reported to js-controller 8, which warns when a port is used twice\nfix adapter crash (uncaught exception) when a client opens a TCP connection to the MQTT server without sending a valid CONNECT packet (e.g. port scan); error handlers no longer assume a known client id",
+        "de": "Mangel an Switch-Befehlen behoben: MotionDetectionSwitch schreibt nicht mehr in nicht existierende State-Commands.MotionDetection; Schaltzustände werden mit dem Wert bestätigt, nicht immer falsch\nAdapter benötigt jetzt node.js >= 22\nDer Port des MQTT-Servers wird an js-controller 8 gemeldet, der warnt, wenn er zweimal benutzt wird\nAdapterabsturz behoben (Ausnahme nicht erkannt), wenn ein Client eine TCP-Verbindung zum MQTT-Server öffnet, ohne ein gültiges CONNECT-Paket zu senden (z. B. Port-Scan)",
+        "ru": "исправлен недостаток команд коммутатора: MotionDetectionSwitch больше не записывает данные в несуществующие команды состояния.MotionDetection; состояния переключателя подтверждаются фактическим значением, а не всегда ложным\nТеперь для адаптера требуется файл node.js >= 22\nПорт сервера MQTT передается в js-controller 8, который предупреждает, если порт используется дважды\nисправить сбой адаптера (необработанное исключение), когда клиент открывает TCP-соединение с сервером MQTT без отправки действительного пакета CONNECT (например, сканирования портов); обработчики ошибок больше не предполагают известный идентификатор клиента",
+        "pt": "corrige a falta de comandos de switch: MotionDetectionSwitch não grava mais em comandos de estado inexistentes.\nO adaptador exige node.js >= 2\nA porta do servidor MQTT é reportada ao js-controller 8, que avisa quando usada duas vezes\ncorrige a falha do adaptador quando um cliente abre uma conexão TCP com o servidor MQTT sem enviar um pacote CONNECT válido (ex. port scan); os gerenciadores de erros não assumem mais um ID de cliente",
+        "nl": "gebrek aan switchopdrachten oplossen: MotionDetectionSwitch schrijft niet langer naar niet-bestaande statuscommando's. MotionDetection; de status van de switch wordt bevestigd met de werkelijke waarde in plaats van altijd onwaar\nVoor de adapter is nu node.js >= 22 nodig\nDe poort van de MQTT-server wordt gerapporteerd aan js-controller 8, die waarschuwt wanneer een poort twee keer wordt gebruikt\neen crash van de adapter herstellen (uitzondering niet afgevangen) wanneer een client een TCP-verbinding opent met de MQTT-server zonder een geldig CONNECT-pakket te verzenden (bijv. poortscan); foutafhandelaars gaan niet langer uit van een bekende client-id",
+        "fr": "corriger un manque de commandes : MotionDetectionSwitch n'écrit plus sur des commandes d'état inexistantes. MotionDetection ; l'état des commutateurs est confirmé par la valeur réelle au lieu de toujours faux\nAdapter nécessite node.js >= 22\nLe port du serveur MQTT est signalé à js-controller 8, qui avertit en cas de double utilisation\ncorriger un crash de l'adaptateur (exception non détectée) lorsqu'un client ouvre une connexion TCP au serveur MQTT sans envoyer de paquet CONNECT valide (scan de port, par exemple) ; les gestionnaires d'erreurs n'ont plus d'identifiant client connu",
+        "it": "correggere la mancanza di comandi: MotionDetectionSwitch non scrive più su comandi di stato inesistenti.MotionDetection; gli stati sono confermati con il valore effettivo anziché sempre falso\nAdapter richiede node.js =2 ora\nLa porta del server MQTT è segnalata a js-controller 8, che avvisa se una porta è usata due volte\nrisolvere il crash dell'adattatore quando un client apre una connessione TCP al server MQTT senza inviare un pacchetto CONNECT valido (ad es. port scan); i gestori non assumono più un ID client noto",
+        "es": "fix ack of switch commands: MotionDetectionSwitch ya no escribe en comandos de estado inexistentes. MotionDetection; los estados del switch se confirman con el valor real en lugar de siempre con falso\nEl adaptador necesita node.js >= 22 ahora\nEl puerto del servidor MQTT pasa a js-controller 8, que avisa cuando un puerto se usa dos veces\ncorregir un fallo del adaptador (excepción no detectada) cuando un cliente abre una conexión TCP al servidor MQTT sin enviar un paquete CONNECT válido (p. ej., escaneo de puertos); los gestores de errores ya no asumen un ID de cliente conocido",
+        "pl": "naprawa poleceń przełącznika: MotionDetectionSwitch nie zapisuje już do nieistniejących poleceń stanu.MotionDetection; stany przełącznika są potwierdzane rzeczywistą wartością zamiast zawsze fałszywą\nAdapter wymaga teraz node.js >= 22\nPort serwera MQTT jest zgłaszany do js-controller 8, który ostrzega, gdy port jest używany dwukrotnie\nnaprawić awarię adaptera (wyjątek niezłapany), gdy klient otwiera połączenie TCP z serwerem MQTT bez wysyłania prawidłowego pakietu CONNECT (np. skanowanie portów); narzędzia obsługi błędów nie przyjmują już znanego identyfikatora klienta",
+        "uk": "виправлено помилку команд перемикання: MotionDetectionSwitch більше не записує до неіснуючих станів Commands.motionDetection; стани комутатора підтверджуються фактичним значенням замість завжди false\nАдаптер вимагає node.js >= 22 зараз\nПорт сервера MQTT повідомляється на js-controller 8, який попереджає, коли порт використовується двічі\nвиправлено збій адаптера (невиявлений виняток), коли клієнт відкриває TCP-з'єднання з сервером MQTT, не надсилаючи дійсний пакет CONNECT (наприклад, сканування портів); обробники помилок більше не приймають відомий ідентифікатор клієнта",
+        "zh-cn": "修复开关命令缺失的问题：MotionDetectionSwitch 不再写入不存在的状态命令。MotionDetection；使用实际值确认开关状态，而不是始终为 false\n适配器现在需要 node.js >= 22\n将 MQTT 服务器的端口报告给 js-controller 8，当一个端口被两次使用时，它会发出警告\n修复客户端在未发送有效的 CONNECT 数据包（例如端口扫描）的情况下打开与 MQTT 服务器的 TCP 连接时发生的适配器崩溃（未捕获的异常）；错误处理程序不再假定已知的客户端 ID"
+      },
       "3.1.5": {
         "en": "fix aedes",
         "de": "aeden reparieren",
@@ -80,19 +93,6 @@
         "pl": "dodaj setBooleanSetting",
         "uk": "додати набірБолеанНалаштування",
         "zh-cn": "添加设置 Boolean 设置"
-      },
-      "3.0.12": {
-        "en": "set batteryLevel to 0 if tablet is offline is configurable",
-        "de": "set Batterie Ebene auf 0 wenn Tablet offline konfigurierbar ist",
-        "ru": "аккумулятор Уровень до 0, если планшет офлайн настраивается",
-        "pt": "bateria de conjunto Nível a 0 se o tablet estiver offline é configurável",
-        "nl": "set batterij Niveau naar 0 als de tablet offline is, is configureerbaar",
-        "fr": "batterie de réglage Niveau à 0 si la tablette est hors ligne est configurable",
-        "it": "set batteria Livello a 0 se il tablet è offline è configurabile",
-        "es": "batería set Nivel a 0 si la tableta está fuera de línea es configurable",
-        "pl": "zestaw baterii Poziom do 0, jeśli tabletka jest offline jest konfigurowalna",
-        "uk": "акумулятор Рівень до 0, якщо планшет вимкнено",
-        "zh-cn": "设置电池 平板电脑离线时为 0级"
       }
     },
     "titleLang": {
