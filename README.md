@@ -51,6 +51,7 @@ Many thanks to @Acgua (https://github.com/Acgua) for [ioBroker.fully-mqtt](https
 
 ## Changelog
 ### **WORK IN PROGRESS**
+- (Brainbug01) fix ack of switch commands: motionDetectionSwitch no longer writes to non-existing state Commands.motionDetection; switch states are confirmed with the actual value instead of always false
 - (copilot) Adapter requires node.js >= 22 now
 - (Brainbug01) fix adapter crash (uncaught exception) when a client opens a TCP connection to the MQTT server without sending a valid CONNECT packet (e.g. port scan); error handlers no longer assume a known client id
 
