@@ -147,10 +147,10 @@
                             "type": "text",
                             "title": "IP Address",
                             "attr": "ip",
-                            "maxLength": 15,
+                            "maxLength": 253,
                             "trim": true,
                             "width": "25%",
-                            "validator": "data.ip != null && data.ip != undefined && data.ip.length > 5",
+                            "validator": "data.ip != null && data.ip != undefined && data.ip.length > 0",
                             "validatorNoSaveOnError": true
                         },
                         {

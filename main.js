@@ -436,8 +436,12 @@ class fullybrowserControll  extends utils.Adapter {
                     chatid: '',
                     telegramInstance: ''
                 };
-                if (!this.isIpAddressValid(lpDevice.ip)) {
-                    this.log.error(`Device "${lpDevice.name || '?'}": Provided IP address "${lpDevice.ip}" is not valid!`);
+                const validHostname = typeof lpDevice.ip === 'string' &&
+                    /^(?=.{1,253}$)(?:[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?\.)+[a-zA-Z](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?$/.test(lpDevice.ip);
+
+                if (!this.isIpAddressValid(lpDevice.ip) &&
+                    !(lpDevice.apiType === 'restapi' && validHostname)) {
+                    this.log.error(`Device "${lpDevice.name || '?'}": Provided IP address or hostname "${lpDevice.ip}" is not valid!`);
                     return false;
                 }
                 if (this.isEmpty(lpDevice.name)) {
