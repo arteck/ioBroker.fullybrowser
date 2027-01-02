@@ -20,8 +20,8 @@
 fullyBrowser Adapter for ioBroker
 ------------------------------------------------------------------------------
 
-This adapter manages your [Fully Kiosk Browser](https://www.fully-kiosk.com) (a Plus License is required). It provides you with a bunch of possibilites to control your tablet through ioBroker, like turning the display on/off, launch any tablet app, launch the screensaver etc. Also, it provides various information in states, like battery level of your tablet, etc. which you can use e.g. for Visualization.
-It can use MQTT or RestAPI connection for public the states.
+This adapter manages your [Fully Kiosk Browser](https://www.fully-kiosk.com) (a Plus License is required). It provides you with a bunch of possibilities to control your tablet through ioBroker, like turning the display on/off, launch any tablet app, launch the screensaver etc. Also, it provides various information in states, like battery level of your tablet, etc. which you can use e.g. for Visualization.
+It can use MQTT or REST API connection to publish the states.
 
 A small excerpt just of the command options:
 
@@ -50,6 +50,11 @@ Many thanks to @Acgua (https://github.com/Acgua) for [ioBroker.fully-mqtt](https
 -->
 
 ## Changelog
+
+### **WORK IN PROGRESS**
+
+- (@Apollon77) Revised all texts and the translations
+
 ### 3.1.6 (2026-12-23)
 - (Brainbug01) fix ack of switch commands: motionDetectionSwitch no longer writes to non-existing state Commands.motionDetection; switch states are confirmed with the actual value instead of always false
 - (copilot) Adapter requires node.js >= 22 now
