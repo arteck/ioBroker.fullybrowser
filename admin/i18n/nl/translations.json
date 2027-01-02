@@ -10,10 +10,8 @@
     "Device Name": "Toestelnaam",
     "Do not process published info more than every x seconds": "Verwerk gepubliceerde informatie niet vaker dan elke x seconden",
     "Do not verify user and password": "Verifieer de gebruiker en het wachtwoord niet",
-    "Enabled": "Ingeschakeld",
     "Expert Settings": "Expert-instellingen",
     "Fully Browser Devices": "Volledig browserapparaten",
-    "Fully MQTT Adapter Documentation": "Volledig MQTT-adapterdocumentatie",
     "IP Address": "IP adres",
     "Log '... Command xxx successfully set to x' as 'debug' and not 'info'": "Log '... Commando xxx succesvol ingesteld op x' als 'debug' en niet 'info'",
     "Logs client and connection errors as 'info' and not as 'error'": "Registreert client- en verbindingsfouten als 'info' en niet als 'fout'",
@@ -29,10 +27,7 @@
     "Successful commands as debug in log": "Succesvolle commando's als foutopsporing in logboek",
     "This disables the username and password verification": "Hierdoor wordt de gebruikersnaam- en wachtwoordverificatie uitgeschakeld",
     "User name": "Gebruikersnaam",
-    "Welcome to Fully MQTT adapter": "Welkom bij de volledig MQTT-adapter",
-    "in milliseconds (500-15000, default: 6000)": "in milliseconden (500-15000, standaard: 6000)",
     "in seconds (2-120, default: 30)": "in seconden (2-120, standaard: 30)",
-    "in seconds (min: 5, default: 60); ignored if MQTT is used": "in seconden (min: 5, standaard: 60); genegeerd als MQTT wordt gebruikt",
     "Picture path": "Afbeeldingspad",
     "picture path for camera pictures": "afbeeldingspad voor camerabeelden, maak de map handmatig aan als deze niet bestaat aanbeveling /opt/iobroker/pics/"
 }

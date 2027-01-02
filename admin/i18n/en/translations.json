@@ -10,10 +10,8 @@
     "Device Name": "Device Name",
     "Do not process published info more than every x seconds": "Do not process published info more than every x seconds",
     "Do not verify user and password": "Do not verify user and password",
-    "Enabled": "Enabled",
     "Expert Settings": "Expert Settings",
     "Fully Browser Devices": "Fully Browser Devices",
-    "Fully MQTT Adapter Documentation": "Fully MQTT Adapter Documentation",
     "IP Address": "IP Address",
     "Log '... Command xxx successfully set to x' as 'debug' and not 'info'": "Log '... Command xxx successfully set to x' as 'debug' and not 'info'",
     "Logs client and connection errors as 'info' and not as 'error'": "Logs client and connection errors as 'info' and not as 'error'",
@@ -29,10 +27,7 @@
     "Successful commands as debug in log": "Successful commands as debug in log",
     "This disables the username and password verification": "This disables the username and password verification",
     "User name": "Username",
-    "Welcome to Fully MQTT adapter": "Welcome to Fully MQTT adapter",
-    "in milliseconds (500-15000, default: 6000)": "in milliseconds (500-15000, default: 6000)",
     "in seconds (2-120, default: 30)": "in seconds (2-120, default: 30)",
-    "in seconds (min: 5, default: 60); ignored if MQTT is used": "in seconds (min: 5, default: 60); ignored if MQTT is used",
     "Picture path": "Picture path",
     "picture path for camera pictures": "picture path for camera pictures (like /opt/iobroker/pics/), create the folder manually if it does not exist"
 }

@@ -10,10 +10,8 @@
     "Device Name": "Ім'я пристрою",
     "Do not process published info more than every x seconds": "Не обробляйте опубліковану інформацію частіше ніж кожні x секунд",
     "Do not verify user and password": "Не перевіряйте користувача та пароль",
-    "Enabled": "Увімкнено",
     "Expert Settings": "Експертні налаштування",
     "Fully Browser Devices": "Повністю браузерні пристрої",
-    "Fully MQTT Adapter Documentation": "Повна документація адаптера MQTT",
     "IP Address": "IP-адреса",
     "Log '... Command xxx successfully set to x' as 'debug' and not 'info'": "Зареєструйте команду \"... Команда xxx успішно встановлена ​​на x\" як \"debug\", а не як \"info\"",
     "Logs client and connection errors as 'info' and not as 'error'": "Реєструє помилки клієнта та підключення як «інформацію», а не як «помилку»",
@@ -29,10 +27,7 @@
     "Successful commands as debug in log": "Успішні команди як налагодження в журналі",
     "This disables the username and password verification": "Це вимикає перевірку імені користувача та пароля",
     "User name": "Ім'я користувача",
-    "Welcome to Fully MQTT adapter": "Ласкаво просимо до адаптера Fully MQTT",
-    "in milliseconds (500-15000, default: 6000)": "у мілісекундах (500-15000, за замовчуванням: 6000)",
     "in seconds (2-120, default: 30)": "за секунди (2-120, за замовчуванням: 30)",
-    "in seconds (min: 5, default: 60); ignored if MQTT is used": "у секундах (хв.: 5, за замовчуванням: 60); ігнорується, якщо використовується MQTT",
     "Picture path": "Шлях до зображення",
     "picture path for camera pictures": "шлях до зображень камери, створіть папку вручну, якщо її немає рекомендація /opt/iobroker/pics/"
 }

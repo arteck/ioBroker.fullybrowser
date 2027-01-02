@@ -10,10 +10,8 @@
     "Device Name": "Nazwa urządzenia",
     "Do not process published info more than every x seconds": "Nie przetwarzaj opublikowanych informacji częściej niż co x sekund",
     "Do not verify user and password": "Nie weryfikuj użytkownika i hasła",
-    "Enabled": "Włączony",
     "Expert Settings": "Ustawienia eksperckie",
     "Fully Browser Devices": "Urządzenia z pełną przeglądarką",
-    "Fully MQTT Adapter Documentation": "Pełna dokumentacja adaptera MQTT",
     "IP Address": "Adres IP",
     "Log '... Command xxx successfully set to x' as 'debug' and not 'info'": "Rejestruj „... Polecenie xxx pomyślnie ustawione na x” jako „debugowanie”, a nie „informacje”",
     "Logs client and connection errors as 'info' and not as 'error'": "Rejestruje błędy klienta i połączenia jako „informacje”, a nie jako „błąd”",
@@ -29,10 +27,7 @@
     "Successful commands as debug in log": "Pomyślne polecenia jako debugowanie w dzienniku",
     "This disables the username and password verification": "Spowoduje to wyłączenie weryfikacji nazwy użytkownika i hasła",
     "User name": "Nazwa użytkownika",
-    "Welcome to Fully MQTT adapter": "Witamy w adapterze Fully MQTT",
-    "in milliseconds (500-15000, default: 6000)": "w milisekundach (500-15000, domyślnie: 6000)",
     "in seconds (2-120, default: 30)": "w sekundach (2-120, domyślnie: 30)",
-    "in seconds (min: 5, default: 60); ignored if MQTT is used": "w sekundach (min: 5, domyślnie: 60); ignorowane, jeśli używany jest MQTT",
     "Picture path": "Ścieżka obrazu",
     "picture path for camera pictures": "ścieżka obrazu dla zdjęć z kamery, utwórz folder ręcznie, jeśli nie istnieje (np. /opt/iobroker/pics/)"
 }
